@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,CV Accuracy
+KNN (k=24),0.9016,0.8929,0.8929,0.8929,0.9502,0.8469
+Logistic Regression,0.8361,0.8,0.8571,0.8276,0.9394,0.8262
+Decision Tree,0.7869,0.7419,0.8214,0.7797,0.8642,0.7477
+Random Forest,0.8689,0.8333,0.8929,0.8621,0.9291,0.7974
